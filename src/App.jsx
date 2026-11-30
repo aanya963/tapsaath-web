@@ -4,10 +4,8 @@ import "./App.css";
 
 const CONFIG = {
   github: "https://github.com/aanya963/TapSaathi",
-  apk: "/tapsaath.apk",
-  // Add your YouTube video URL when it is ready.
+  apk: "https://github.com/aanya963/tapsaath-web/releases/download/v0.1.0/tapsaath.apk",
   youtube: "",
-  // Change to true after adding the APK to public/.
   apkReady: true,
 };
 
